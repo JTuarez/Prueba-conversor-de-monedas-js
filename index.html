@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Conversor</title>
+  </head>
+  <body>
+    <h1>Conversor de monedas Nacional</h1>
+
+    <div class="card">
+      <label for="monto">Pesos CLP</label>
+      <input id="monto" type="number" placeholder="Ej: 25000" />
+
+      <label for="moneda">Moneda a convertir:</label>
+      <select id="moneda">
+        <!-- Se llenará con JS usando la API -->
+      </select>
+
+      <button id="btnBuscar">Buscar</button>
+
+      <p id="resultado">Resultado: -</p>
+      <p id="error" class="error"></p>
+    </div>
+
+    <!-- Contenedor para el gráfico -->
+    <div class="chart-container">
+      <canvas id="myChart"></canvas>
+    </div>
+
+    <!-- Chart.js CDN (para el gráfico, requisito 5) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Tu script -->
+    <script src="./main.js"></script>
+  </body>
+</html>
